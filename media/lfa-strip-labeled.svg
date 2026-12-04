@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" font-family="Arial" font-size="20">
+<rect width="900" height="240" fill="white"/>
+<rect x="20" y="90" width="860" height="40" fill="#222"/>
+<rect x="20" y="80" width="150" height="40" fill="#ddd" stroke="#555"/>
+<rect x="170" y="80" width="130" height="40" fill="#c0392b" stroke="#555"/>
+<rect x="300" y="80" width="420" height="40" fill="#f7f7f7" stroke="#555"/>
+<rect x="420" y="80" width="20" height="40" fill="#2e6fb5"/>
+<rect x="560" y="80" width="20" height="40" fill="#2e9b45"/>
+<rect x="720" y="80" width="160" height="40" fill="#999" stroke="#555"/>
+<text x="235" y="60" text-anchor="middle" font-size="16">AuNP–RSA conjugates</text>
+<text x="430" y="60" text-anchor="middle" font-size="16">anti‑human IgM Ab</text>
+<text x="570" y="35" text-anchor="middle" font-size="16">anti‑RSA Ab</text>
+<line x1="570" y1="42" x2="570" y2="78" stroke="#555"/>
+<text x="510" y="215" text-anchor="middle" font-size="16" fill="#555">nitrocellulose membrane (flow →)</text>
+<text x="95" y="172" text-anchor="middle">Sample pad</text>
+<text x="235" y="172" text-anchor="middle">Conjugate pad</text>
+<text x="430" y="172" text-anchor="middle">Test line</text>
+<text x="570" y="172" text-anchor="middle">Control line</text>
+<text x="800" y="172" text-anchor="middle">Absorbent pad</text>
+</svg>

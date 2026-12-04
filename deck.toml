@@ -1,0 +1,14 @@
+[deck]
+title       = "PHMD 274B Pharmaceutics Final"
+summary     = "Flashcards for the PHMD 274B final, organized by the study guide's lectures."
+description = """
+Covers every topic on the PHMD 274B final exam study guide: PK of biologics, drug delivery,
+biomaterials and extended release, targeted nanomedicine, nanomaterials in diagnostics,
+biosimilars, dose calculations, and the earlier topics (introduction, drug development,
+proteins, mAbs, ADCs, protein binding, sterile compounding). One subdeck per lecture.
+Cards tagged "guess" were pieced together or worked out by hand; check them against your notes.
+"""
+keywords    = ["pharmacy", "pharmaceutics", "biologics", "drug delivery", "sterile compounding", "PHMD 274B"]
+license     = "CC-BY-SA-4.0"
+attribution = "Written by meghp24 with Claude, in original wording from the course study guide. Diagrams are original."
+source_url  = "https://github.com/meghp24/phmd274b-final-deck/blob/main/CREDITS.md"
