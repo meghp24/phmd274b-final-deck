@@ -6,7 +6,7 @@ tags  = ["L15"]
 
 ## Text
 
-Quantum dot applications: {{c1::cancer detection}}, {{c2::infectious disease testing}}, {{c3::genetic analysis (e.g., FISH)}}.
+Quantum dot applications: {{c1::cancer detection}}, {{c1::infectious disease testing}}, {{c1::genetic analysis (e.g., FISH)}}.
 
 ## Extra
 

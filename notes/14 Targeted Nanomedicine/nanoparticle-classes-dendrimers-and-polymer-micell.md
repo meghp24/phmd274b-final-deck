@@ -6,7 +6,7 @@ tags  = ["L14"]
 
 ## Text
 
-Nanoparticle classes: dendrimers and polymer micelles are {{c1::polymeric}}; liposomes and LNPs are {{c2::lipid based}}; gold NPs, quantum dots and iron oxide NPs are {{c3::inorganic}}.
+Nanoparticle classes: dendrimers and polymer micelles are {{c1::polymeric}}; liposomes and LNPs are {{c1::lipid based}}; gold NPs, quantum dots and iron oxide NPs are {{c1::inorganic}}.
 
 ## Extra
 

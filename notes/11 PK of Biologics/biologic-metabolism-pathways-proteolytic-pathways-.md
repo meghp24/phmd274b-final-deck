@@ -6,7 +6,7 @@ tags  = ["L11"]
 
 ## Text
 
-Biologic metabolism pathways: {{c1::proteolytic pathways (lysosomal proteolysis)}}; {{c2::phagocytosis by the reticuloendothelial system (RES)}}; {{c3::nonspecific endocytosis}}.
+Biologic metabolism pathways: {{c1::proteolytic pathways (lysosomal proteolysis)}}; {{c1::phagocytosis by the reticuloendothelial system (RES)}}; {{c1::nonspecific endocytosis}}.
 
 ## Extra
 

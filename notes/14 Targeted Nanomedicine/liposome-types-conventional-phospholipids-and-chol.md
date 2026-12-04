@@ -6,7 +6,7 @@ tags  = ["L14"]
 
 ## Text
 
-Liposome types: {{c1::conventional}} (phospholipids and cholesterol, neutral or negative); {{c2::PEGylated (stealth)}} (longer circulation, avoids immune clearance); {{c3::cationic}} (binds nucleic acids).
+Liposome types: {{c1::conventional}} (phospholipids and cholesterol, neutral or negative); {{c1::PEGylated (stealth)}} (longer circulation, avoids immune clearance); {{c1::cationic}} (binds nucleic acids).
 
 ## Extra
 

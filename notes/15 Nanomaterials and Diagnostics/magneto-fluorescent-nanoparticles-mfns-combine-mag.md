@@ -6,7 +6,7 @@ tags  = ["L15"]
 
 ## Text
 
-Magneto fluorescent nanoparticles (MFNs) combine {{c1::magnetic manipulation}} with {{c2::fluorescent tracking}}, enhancing contrast in {{c3::MRI and optical imaging}}.
+Magneto fluorescent nanoparticles (MFNs) combine {{c1::magnetic manipulation}} with {{c1::fluorescent tracking}}, enhancing contrast in {{c1::MRI and optical imaging}}.
 
 ## Extra
 

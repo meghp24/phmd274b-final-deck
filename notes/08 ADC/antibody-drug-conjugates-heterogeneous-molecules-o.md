@@ -6,7 +6,7 @@ tags  = ["L08"]
 
 ## Text
 
-Antibody drug conjugates: heterogeneous molecules of {{c1::cytotoxic drug(s)}} linked to an {{c2::antibody (whole mAb or fragment)}} via a stable chemical {{c3::linker}}.
+Antibody drug conjugates: heterogeneous molecules of {{c1::cytotoxic drug(s)}} linked to an {{c1::antibody (whole mAb or fragment)}} via a stable chemical {{c1::linker}}.
 
 ## Extra
 

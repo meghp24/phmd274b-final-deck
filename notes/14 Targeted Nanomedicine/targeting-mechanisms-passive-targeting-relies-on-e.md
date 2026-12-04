@@ -6,7 +6,7 @@ tags  = ["L14"]
 
 ## Text
 
-Targeting mechanisms: {{c1::passive}} targeting relies on EPR; {{c2::active}} targeting uses surface ligands or antibodies (e.g., folate, trastuzumab); {{c3::stimuli responsive}} targeting releases drug in response to pH, temperature, light, ultrasound or magnetic fields.
+Targeting mechanisms: {{c1::passive}} targeting relies on EPR; {{c1::active}} targeting uses surface ligands or antibodies (e.g., folate, trastuzumab); {{c1::stimuli responsive}} targeting releases drug in response to pH, temperature, light, ultrasound or magnetic fields.
 
 ## Extra
 

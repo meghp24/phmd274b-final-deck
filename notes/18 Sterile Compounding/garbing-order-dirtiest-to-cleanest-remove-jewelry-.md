@@ -6,7 +6,7 @@ tags  = ["sterile"]
 
 ## Text
 
-Garbing order (dirtiest to cleanest): remove jewelry; head cover, face mask, shoe covers; {{c1::hand washing}}; {{c2::gown}}; {{c3::alcohol hand rub}}; {{c4::sterile gloves}}.
+Garbing order (dirtiest to cleanest): remove jewelry; head cover, face mask, shoe covers; {{c1::hand washing}}; {{c1::gown}}; {{c1::alcohol hand rub}}; {{c1::sterile gloves}}.
 
 ## Extra
 

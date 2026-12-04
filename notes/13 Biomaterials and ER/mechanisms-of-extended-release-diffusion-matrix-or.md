@@ -6,7 +6,7 @@ tags  = ["L13"]
 
 ## Text
 
-Mechanisms of extended release: {{c1::diffusion}} (matrix or reservoir), {{c2::degradation}}, {{c3::erosion}}, {{c4::swelling}}.
+Mechanisms of extended release: {{c1::diffusion}} (matrix or reservoir), {{c1::degradation}}, {{c1::erosion}}, {{c1::swelling}}.
 
 ## Extra
 

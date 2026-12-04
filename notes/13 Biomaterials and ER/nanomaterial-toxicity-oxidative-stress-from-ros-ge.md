@@ -6,7 +6,7 @@ tags  = ["L13"]
 
 ## Text
 
-Nanomaterial toxicity: {{c1::oxidative stress}} from ROS; {{c2::genotoxicity}} (DNA damage); {{c3::immunotoxicity}} (cytokine release, immune activation).
+Nanomaterial toxicity: {{c1::oxidative stress}} from ROS; {{c1::genotoxicity}} (DNA damage); {{c1::immunotoxicity}} (cytokine release, immune activation).
 
 ## Extra
 

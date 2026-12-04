@@ -6,7 +6,7 @@ tags  = ["L05"]
 
 ## Text
 
-Protein structure: {{c1::primary}} is the amino acid sequence; {{c2::secondary}} is local folding held by hydrogen bonds; {{c3::tertiary}} is the 3D functional structure; {{c4::quaternary}} is two or more chains assembled.
+Protein structure: {{c1::primary}} is the amino acid sequence; {{c1::secondary}} is local folding held by hydrogen bonds; {{c1::tertiary}} is the 3D functional structure; {{c1::quaternary}} is two or more chains assembled.
 
 ## Extra
 

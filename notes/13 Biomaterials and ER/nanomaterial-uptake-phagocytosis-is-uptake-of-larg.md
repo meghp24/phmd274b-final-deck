@@ -6,7 +6,7 @@ tags  = ["L13"]
 
 ## Text
 
-Nanomaterial uptake: {{c1::phagocytosis}} is uptake of larger particles by macrophages; {{c2::pinocytosis}} is nonspecific fluid phase uptake; {{c3::receptor mediated endocytosis}} is targeted uptake via ligands (e.g., transferrin).
+Nanomaterial uptake: {{c1::phagocytosis}} is uptake of larger particles by macrophages; {{c1::pinocytosis}} is nonspecific fluid phase uptake; {{c1::receptor mediated endocytosis}} is targeted uptake via ligands (e.g., transferrin).
 
 ## Extra
 

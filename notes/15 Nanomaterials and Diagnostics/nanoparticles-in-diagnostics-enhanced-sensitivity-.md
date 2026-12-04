@@ -6,7 +6,7 @@ tags  = ["L15"]
 
 ## Text
 
-Nanoparticles in diagnostics: {{c1::enhanced sensitivity}} from high surface area; {{c2::targeted detection}} from ligand functionalization; {{c3::multiplexing}}, detecting multiple targets in a single test.
+Nanoparticles in diagnostics: {{c1::enhanced sensitivity}} from high surface area; {{c1::targeted detection}} from ligand functionalization; {{c1::multiplexing}}, detecting multiple targets in a single test.
 
 ## Extra
 

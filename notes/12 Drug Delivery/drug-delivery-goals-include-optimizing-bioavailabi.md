@@ -6,7 +6,7 @@ tags  = ["L12"]
 
 ## Text
 
-Drug delivery goals include optimizing {{c1::bioavailability}}, {{c2::targeted delivery}} (maximize effect at the target site, minimize off target effects), and {{c3::controlled release}}.
+Drug delivery goals include optimizing {{c1::bioavailability}}, {{c1::targeted delivery}} (maximize effect at the target site, minimize off target effects), and {{c1::controlled release}}.
 
 ## Extra
 

@@ -6,7 +6,7 @@ tags  = ["L13"]
 
 ## Text
 
-Biomaterial classes: PLGA and PEG are {{c1::polymers}}; chitosan and gelatin are {{c2::hydrogels}}; phospholipids and cholesterol are {{c3::lipids}}; albumin is a {{c4::protein based excipient}}.
+Biomaterial classes: PLGA and PEG are {{c1::polymers}}; chitosan and gelatin are {{c1::hydrogels}}; phospholipids and cholesterol are {{c1::lipids}}; albumin is a {{c1::protein based excipient}}.
 
 ## Extra
 
